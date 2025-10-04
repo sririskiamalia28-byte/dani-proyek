@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Peduli Hidup, Peduli Alam</title>
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; font-family: 'Arial', sans-serif; }
+
+    body {
+      background: #eafaf1;
+      color: #2e7d32;
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      background: #388e3c;
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2em;
+    }
+
+    nav {
+      background: #2e7d32;
+      display: flex;
+      justify-content: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding: 15px 25px;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      background: #1b5e20;
+    }
+
+    .hero {
+      background: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1470&q=80') center/cover no-repeat;
+      color: white;
+      text-align: center;
+      padding: 120px 20px;
+    }
+
+    .hero h2 {
+      font-size: 3em;
+      margin-bottom: 15px;
+      text-shadow: 2px 2px 5px #000;
+    }
+
+    .hero p {
+      font-size: 1.2em;
+      text-shadow: 1px 1px 3px #000;
+    }
+
+    .hero button {
+      background: #43a047;
+      color: white;
+      border: none;
+      padding: 12px 25px;
+      cursor: pointer;
+      font-size: 1em;
+      border-radius: 5px;
+      margin-top: 15px;
+      transition: 0.3s;
+    }
+
+    .hero button:hover {
+      background: #1b5e20;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    section h2 {
+      text-align: center;
+      margin-bottom: 40px;
+      font-size: 2em;
+    }
+
+    .cards {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .card {
+      background: white;
+      border-radius: 10px;
+      padding: 20px;
+      width: 300px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+
+    footer {
+      background: #2e7d32;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    footer p {
+      margin: 5px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Peduli Hidup, Peduli Alam</h1>
+    <p>Bersama menjaga bumi untuk generasi mendatang</p>
+  </header>
+
+  <nav>
+    <a href="#about">Tentang</a>
+    <a href="#programs">Program</a>
+  </nav>
+
+  <section class="hero">
+    <h2>Jadilah Bagian dari Perubahan</h2>
+    <p>Bersama kita bisa membuat bumi lebih hijau, bersih, dan lestari.</p>
+    <button onclick="alert('Terima kasih sudah peduli!')">Gabung Sekarang</button>
+  </section>
+
+  <section id="about">
+    <h2>Tentang Kami</h2>
+    <p>Kami adalah komunitas yang peduli terhadap lingkungan dan kelestarian alam. Melalui aksi nyata seperti penanaman pohon, edukasi lingkungan, dan kegiatan bersih-bersih, kami ingin menciptakan bumi yang lebih sehat untuk generasi sekarang dan masa depan.</p>
+  </section>
+
+  <section id="programs">
+    <h2>Program Kami</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1584036561566-baf8f5f1b144?auto=format&fit=crop&w=800&q=80" alt="Penghijauan">
+        <h3>Penghijauan</h3>
+        <p>Kegiatan menanam pohon untuk memulihkan lingkungan dan mengurangi polusi.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1597645587822-e99fa5d45d25?auto=format&fit=crop&w=800&q=80" alt="Aksi Bersih">
+        <h3>Aksi Bersih Lingkungan</h3>
+        <p>Mengadakan aksi bersih pantai, sungai, dan lingkungan sekitar agar tetap bersih dan sehat.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80" alt="Edukasi Lingkungan">
+        <h3>Edukasi Lingkungan</h3>
+        <p>Mengedukasi masyarakat tentang pentingnya menjaga alam dan meminimalisir sampah.</p>
+      </div>
+    </div>
+</section>
+  <footer>
+    <p>&copy; 2025 Peduli Hidup, Peduli Alam. Semua Hak Dilindungi.</p>
+  </footer>
+
+</body>
+</html>
